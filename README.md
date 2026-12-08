@@ -1,4 +1,4 @@
-## Project Status
+## Project Status/availability site
 
 This repository contains an earlier version of the application. The application has since been further developed and is actively maintained on a private VPS, featuring an updated interface, additional functionality, and an administration panel.
 
