@@ -1,4 +1,4 @@
-# Status site
+# Status/availability site
 
 Visitors open `/` to see if I'm around. The admin opens a secret link, picks a status, and adds an optional note.
 
